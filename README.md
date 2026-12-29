@@ -10,6 +10,7 @@ MyLuxCar 為車機 HA200 提供個人化介面，並開放安裝程式、開發�
 | 製作小工具或 App | [教學：第一個小工具](https://github.com/haomaitw/myluxcar-sdk/blob/main/docs/第一個小工具.md) |
 | 查詢類別、方法與車輛資料 | [API 參考](https://github.com/haomaitw/myluxcar-sdk/blob/main/docs/API參考.md) |
 | 協助測試、撰寫教學、回覆問題或提供素材 | [分工與第一件工作](docs/分工.md) |
+| 查看常見問題 | [常見問題](docs/常見問題.md) |
 | 回報問題 | [選擇表單](../../issues/new/choose) |
 | 提問、提出想法、分享作品 | [討論區](../../discussions) |
 
