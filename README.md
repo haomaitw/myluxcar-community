@@ -1,6 +1,16 @@
-# MyLuxCar 開放社群
+<p align="center"><img src="images/banner.png" alt="MyLuxCar 開放社群" width="100%"></p>
 
-MyLuxCar 為車機 HA200 提供個人化介面，並開放安裝程式、開發工具與介面元件。本倉庫是所有公開專案的入口，說明如何使用、參與及投稿。
+<p align="center">
+<a href="https://github.com/haomaitw/myluxcar-installer"><b>安裝至車機</b></a>　・　
+<a href="docs/開發者入門.md"><b>開始開發</b></a>　・　
+<a href="docs/分工.md"><b>參與協作</b></a>　・　
+<a href="docs/常見問題.md"><b>常見問題</b></a>　・　
+<a href="../../discussions"><b>討論區</b></a>
+</p>
+
+MyLuxCar 為車機 HA200 提供個人化介面，並開放安裝程式、開發工具與介面元件。本倉庫是所有公開專案的入口。
+
+<img src="images/overview.png" alt="車機首頁、儀表主題與手機 App" width="100%">
 
 ## 從這裡開始
 
@@ -8,18 +18,24 @@ MyLuxCar 為車機 HA200 提供個人化介面，並開放安裝程式、開發�
 |---|---|
 | 將個人化介面安裝至車機 | [安裝程式與圖文教學](https://github.com/haomaitw/myluxcar-installer) |
 | 參與開發並自行測試 | [開發者入門](docs/開發者入門.md) |
-| 製作小工具或 App | [教學：第一個小工具](https://github.com/haomaitw/myluxcar-sdk/blob/main/docs/第一個小工具.md) |
+| 讓 AI 工具協助開發 | [AI 開工指引](AGENTS.md) |
+| 製作第一個小工具 | [教學：第一個小工具](https://github.com/haomaitw/myluxcar-sdk/blob/main/docs/第一個小工具.md) |
 | 查詢類別、方法與車輛資料 | [API 參考](https://github.com/haomaitw/myluxcar-sdk/blob/main/docs/API參考.md) |
-| 協助測試、撰寫教學、回覆問題或提供素材 | [分工與第一件工作](docs/分工.md) |
+| 協助測試、教學、支援或提供素材 | [分工與第一件工作](docs/分工.md) |
 | 查看常見問題 | [常見問題](docs/常見問題.md) |
 | 回報問題 | [選擇表單](../../issues/new/choose) |
-| 提問、提出想法、分享作品 | [討論區](../../discussions) |
+
+## 一起參與
+
+不需要會寫程式。選一件小工作開始即可。
+
+<a href="docs/分工.md"><img src="images/teams.png" alt="測試、教學、支援、素材、資料、開發六個小組" width="100%"></a>
 
 ## 公開專案
 
 | 專案 | 內容 | 授權 | 狀態 |
 |---|---|---|---|
-| [myluxcar-installer](https://github.com/haomaitw/myluxcar-installer) | Windows、macOS 安裝程式與教學 | MIT | 可使用 |
+| [myluxcar-installer](https://github.com/haomaitw/myluxcar-installer) | Windows、macOS 安裝程式與教學 | MIT | 可使用，尚待更多實車回報 |
 | [myluxcar-sdk](https://github.com/haomaitw/myluxcar-sdk) | 小工具與 App 的標準、SDK、檢查與預覽工具 | Apache-2.0（文件另計） | 草案，車機尚未支援 |
 | [myluxcar-ui](https://github.com/haomaitw/myluxcar-ui) | 車內大螢幕介面元件 | Apache-2.0 | 可使用 |
 | [myluxcar-lrc](https://github.com/haomaitw/myluxcar-lrc) | 同步歌詞解析，不含歌詞 | Apache-2.0 | 可使用 |
@@ -37,15 +53,14 @@ MyLuxCar 為車機 HA200 提供個人化介面，並開放安裝程式、開發�
 
 | 主題 | 文件 |
 |---|---|
-| 分工、所需能力、第一件工作 | [分工](docs/分工.md) |
-| 提案、審核、發佈與下架的流程 | [運作機制](docs/運作機制.md) |
-| 實車測試的步驟與回報格式 | [測試標準](docs/測試標準.md) |
-| 教學文件與 PDF 的製作方式 | [教學標準](docs/教學標準.md) |
-| 儀表迎賓影片、桌布與音效的規格 | [素材標準](docs/素材標準.md) |
-| 回覆使用者問題的方式 | [支援標準](docs/支援標準.md) |
-| 安全問題的回報方式 | [SECURITY](SECURITY.md) |
+| 提案、審核、發佈與下架 | [運作機制](docs/運作機制.md) |
+| 實車測試步驟與回報格式 | [測試標準](docs/測試標準.md) |
+| 教學文件與 PDF | [教學標準](docs/教學標準.md) |
+| 儀表迎賓影片、桌布與音效 | [素材標準](docs/素材標準.md) |
+| 回覆使用者問題 | [支援標準](docs/支援標準.md) |
+| 安全問題 | [SECURITY](SECURITY.md) |
 | 互動準則 | [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) |
 
 ## 聲明
 
-MyLuxCar 為獨立開發，與車輛製造商無隸屬或合作關係；各商標屬其所有人。本倉庫的文件與範本採 [CC BY 4.0](LICENSE)，不包含 MyLuxCar 名稱與標誌的使用權。
+MyLuxCar 為獨立開發，與車輛製造商無隸屬或合作關係；各商標屬其所有人。本倉庫的文件與範本採 [CC BY 4.0](LICENSE)；圖片、MyLuxCar 名稱與標誌不在授權範圍。
