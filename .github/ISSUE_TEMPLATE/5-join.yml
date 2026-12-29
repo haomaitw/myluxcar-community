@@ -1,0 +1,22 @@
+name: 加入協作
+description: 參與測試、教學、支援、素材、資料或開發
+labels: [協作]
+body:
+  - type: checkboxes
+    id: team
+    attributes:
+      label: 想參加的小組
+      options: [{label: 測試}, {label: 教學}, {label: 支援}, {label: 素材}, {label: 資料}, {label: 開發}]
+  - type: input
+    id: time
+    attributes: {label: 可投入的時間, placeholder: 例如 每週 2 小時}
+    validations: {required: true}
+  - type: textarea
+    id: about
+    attributes: {label: 擅長的項目或作品}
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 個人資料
+      options:
+        - {label: "內容與附件沒有車牌、車身號碼、位置、帳號或電話", required: true}

@@ -1,0 +1,30 @@
+name: 問題回報
+description: 車機、手機 App 或安裝過程發生問題
+labels: [問題]
+body:
+  - type: dropdown
+    id: where
+    attributes: {label: 發生位置, options: [中控, 儀表, 手機 App（iOS）, 手機 App（Android）, 電腦安裝程式]}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: 版本, placeholder: "例如 車機 1.0.3、App 1.7.5"}
+    validations: {required: true}
+  - type: dropdown
+    id: safety
+    attributes: {label: 是否影響行車, options: [否, 是（請先停止使用）, 不確定]}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: 操作步驟與結果, description: 請寫明發生時間、操作步驟、實際結果與預期結果}
+    validations: {required: true}
+  - type: dropdown
+    id: repeat
+    attributes: {label: 發生頻率, options: [每次, 偶爾, 只有一次]}
+    validations: {required: true}
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 個人資料
+      options:
+        - {label: "內容與附件沒有車牌、車身號碼、位置、帳號或電話", required: true}

@@ -1,0 +1,37 @@
+name: 實車測試回報
+description: 依測試標準完成檢查後填寫
+labels: [測試]
+body:
+  - type: input
+    id: version
+    attributes: {label: 車機版本}
+    validations: {required: true}
+  - type: input
+    id: date
+    attributes: {label: 測試日期, placeholder: "例如 2027-01-05"}
+    validations: {required: true}
+  - type: textarea
+    id: result
+    attributes:
+      label: 基本檢查結果
+      description: 每項填寫：通過／不通過／無法重現／未測
+      value: |
+        1. 下電後重新上電：
+        2. 檔位與倒車影像：
+        3. 方向燈與頭燈：
+        4. 空調與音量：
+        5. 音樂與電話：
+        6. 深色與淺色：
+        7. 導航與手機連線：
+        8. 排入 D 檔時影片停止：
+        9. 充電狀態：
+    validations: {required: true}
+  - type: textarea
+    id: note
+    attributes: {label: 補充說明}
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 個人資料
+      options:
+        - {label: "內容與附件沒有車牌、車身號碼、位置、帳號或電話", required: true}

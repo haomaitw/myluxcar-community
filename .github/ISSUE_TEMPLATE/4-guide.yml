@@ -1,0 +1,29 @@
+name: 教學投稿或更正
+description: 提供新教學，或指出現有內容的錯誤
+labels: [教學]
+body:
+  - type: input
+    id: title
+    attributes: {label: 標題}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: 適用版本}
+    validations: {required: true}
+  - type: textarea
+    id: content
+    attributes: {label: 內容或檔案連結}
+    validations: {required: true}
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: 確認
+      options:
+        - {label: 已由未參與製作的人照著完成一次（更正內容時不需要）}
+        - {label: 圖片為自行擷取或已取得授權, required: true}
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 個人資料
+      options:
+        - {label: "內容與附件沒有車牌、車身號碼、位置、帳號或電話", required: true}
