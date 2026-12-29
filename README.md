@@ -18,12 +18,21 @@ MyLuxCar 為車機 HA200 提供個人化介面，並開放安裝程式、開發�
 |---|---|
 | 將個人化介面安裝至車機 | [安裝程式與圖文教學](https://github.com/haomaitw/myluxcar-installer) |
 | 參與開發並自行測試 | [開發者入門](docs/開發者入門.md) |
+| 了解可參與的項目與開發者模式 | [開發者生態](docs/開發者生態.md) |
+| 瀏覽或登錄作品 | [作品集](作品集.md) |
+| 下載儀表迎賓影片 | [儀表迎賓影片](素材/儀表迎賓/README.md) |
 | 讓 AI 工具協助開發 | [AI 開工指引](AGENTS.md) |
 | 製作第一個小工具 | [教學：第一個小工具](https://github.com/haomaitw/myluxcar-sdk/blob/main/docs/第一個小工具.md) |
 | 查詢類別、方法與車輛資料 | [API 參考](https://github.com/haomaitw/myluxcar-sdk/blob/main/docs/API參考.md) |
 | 協助測試、教學、支援或提供素材 | [分工與第一件工作](docs/分工.md) |
 | 查看常見問題 | [常見問題](docs/常見問題.md) |
 | 回報問題 | [選擇表單](../../issues/new/choose) |
+
+## 開發者生態
+
+以框架、標準與 SDK 為核心，各項目皆有對應的規則與檢查方式。新的項目由[標準提案](../../issues/new/choose)開始。
+
+<a href="docs/開發者生態.md"><img src="images/ecosystem.png" alt="以框架、標準與 SDK 為核心的參與項目" width="100%"></a>
 
 ## 一起參與
 
@@ -36,7 +45,7 @@ MyLuxCar 為車機 HA200 提供個人化介面，並開放安裝程式、開發�
 | 專案 | 內容 | 授權 | 狀態 |
 |---|---|---|---|
 | [myluxcar-installer](https://github.com/haomaitw/myluxcar-installer) | Windows、macOS 安裝程式與教學 | MIT | 可使用，尚待更多實車回報 |
-| [myluxcar-sdk](https://github.com/haomaitw/myluxcar-sdk) | 小工具與 App 的標準、SDK、檢查與預覽工具 | Apache-2.0（文件另計） | 草案，車機尚未支援 |
+| [myluxcar-sdk](https://github.com/haomaitw/myluxcar-sdk) | 小工具與 App 的標準、SDK、檢查與預覽工具 | Apache-2.0（文件另計） | 1.0 草案；車機測試版 1.0.7 起可試用（尚待發佈） |
 | [myluxcar-ui](https://github.com/haomaitw/myluxcar-ui) | 車內大螢幕介面元件 | Apache-2.0 | 可使用 |
 | [myluxcar-lrc](https://github.com/haomaitw/myluxcar-lrc) | 同步歌詞解析，不含歌詞 | Apache-2.0 | 可使用 |
 
@@ -53,6 +62,7 @@ MyLuxCar 為車機 HA200 提供個人化介面，並開放安裝程式、開發�
 
 | 主題 | 文件 |
 |---|---|
+| 參與項目、作品階段與標準提案 | [開發者生態](docs/開發者生態.md) |
 | 提案、審核、發佈與下架 | [運作機制](docs/運作機制.md) |
 | 實車測試步驟與回報格式 | [測試標準](docs/測試標準.md) |
 | 教學文件與 PDF | [教學標準](docs/教學標準.md) |
