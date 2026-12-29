@@ -45,7 +45,7 @@ MyLuxCar 為車機 HA200 提供個人化介面，並開放安裝程式、開發�
 | 專案 | 內容 | 授權 | 狀態 |
 |---|---|---|---|
 | [myluxcar-installer](https://github.com/haomaitw/myluxcar-installer) | Windows、macOS 安裝程式與教學 | MIT | 可使用，尚待更多實車回報 |
-| [myluxcar-sdk](https://github.com/haomaitw/myluxcar-sdk) | 小工具與 App 的標準、SDK、檢查與預覽工具 | Apache-2.0（文件另計） | 1.0 草案；車機測試版 1.0.7 起可試用（尚待發佈） |
+| [myluxcar-sdk](https://github.com/haomaitw/myluxcar-sdk) | 小工具與 App 的標準、SDK、檢查與預覽工具 | Apache-2.0（文件另計） | 1.0 草案；車機測試版 1.0.7 起可試用 |
 | [myluxcar-ui](https://github.com/haomaitw/myluxcar-ui) | 車內大螢幕介面元件 | Apache-2.0 | 可使用 |
 | [myluxcar-lrc](https://github.com/haomaitw/myluxcar-lrc) | 同步歌詞解析，不含歌詞 | Apache-2.0 | 可使用 |
 
